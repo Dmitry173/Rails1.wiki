@@ -1,1 +1,1 @@
-Welcome to the Rails1 wiki!
+![](https://i.imgur.com/uH3R28Q.png)
